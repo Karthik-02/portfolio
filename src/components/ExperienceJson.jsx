@@ -10,9 +10,10 @@ const experiences = [
     role: 'Junior Developer',
     logo: 'https://media.licdn.com/dms/image/D4D0BAQGpBKjtkJE60w/company-logo_100_100/0/1715777706194/exertsense_solutions_logo?e=1727308800&v=beta&t=XmZGEpneXgr64J_T_faqd8JN2oO_clG-UNFq9keiiFo',
     details: [
-      'Worked in an In-House Project that provides permission based access control to cloud resources in AWS using golang.',
-      'Worked on a Christianity Based Social Media App called The Ark.',
-      'Learned Native Mobile App UI using Kotlin based Jetpack Compose framework.',
+      'Robert V. Finley Legacy Project (Paul AI): Developed backend components using FastAPI, PostgreSQL, and Qdrant for vector storage; engineered document ingestion workflows with OpenAI text-embedding-3-small.',
+      'Implemented hybrid RAG pipeline combining Qdrant dense vector retrieval with PostgreSQL full-text search, utilizing Reciprocal Rank Fusion (RRF) and evidence evaluation logic.',
+      'The Ark: Resolved React Native application issues, revamped administrative panel UI, and implemented backend post view-count tracking & category-based content organization across posts, polls, and reels.',
+      'Ark Bifrost Portal: Implemented inbound rules management functionality within an internal cloud access management platform developed using Go and AWS for permission-based access to cloud resources.',
     ],
   },
   {
@@ -22,9 +23,9 @@ const experiences = [
     role: 'Software Developer Intern',
     logo: 'https://media.licdn.com/dms/image/D4D0BAQGpBKjtkJE60w/company-logo_100_100/0/1715777706194/exertsense_solutions_logo?e=1727308800&v=beta&t=XmZGEpneXgr64J_T_faqd8JN2oO_clG-UNFq9keiiFo',
     details: [
-      'Worked on a donation management admin panel using Nodejs and Reactjs.',
-      'Majorly worked on building efficient backend APIs using Nodejs and Express.',
-      'Introduced Authentication mechanism to the same application',
+      'Advanced Native Missions: Developed backend application functionality using Node.js, Express.js, and PostgreSQL for a donation management platform.',
+      'Contributed to payment refund processing through Stripe and integrated Salesforce workflows.',
+      'Introduced user authentication mechanisms and built efficient RESTful backend APIs.',
     ],
   },
   {

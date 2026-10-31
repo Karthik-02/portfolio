@@ -5,9 +5,13 @@ import '../styles/about.css';
 const skills = [
   { name: 'JavaScript', dot: '#fbbf24' },
   { name: 'Node.js', dot: '#4ade80' },
-  { name: 'React', dot: '#38bdf8' },
+  { name: 'Python', dot: '#38bdf8' },
+  { name: 'FastAPI', dot: '#4ade80' },
   { name: 'Golang', dot: '#f87171' },
-  { name: 'Jetpack Compose -Kotlin', dot: '#fbbf24' },
+  { name: 'React', dot: '#38bdf8' },
+  { name: 'PostgreSQL', dot: '#38bdf8' },
+  { name: 'AWS', dot: '#f97316' },
+  { name: 'Qdrant / Vector DB', dot: '#fbbf24' },
   { name: 'MERN Stack', dot: '#38bdf8' },
   { name: 'SQL', dot: '#38bdf8' },
   { name: 'Java', dot: '#f97316' },
@@ -49,10 +53,7 @@ const AboutHtml = () => {
             the intersection of clean code and great user experience.
           </p>
           <p>
-            I am currently working as a <strong>Junior Developer at Justo Global</strong>, During my <strong> intern, I worked on a donation management admin panel</strong>. Later I have also worked on
-            <strong> Permission Based Access Control In-House Project that used to manage cloud resources like Amazon Web Services using Golang as backend</strong>.
-            I have also learned <strong>Native Android Development</strong> using <strong> Kotlin Jetpack Compose Framework</strong>. I have also done features in
-            a Christianity Based Social Media App called <strong> The Ark </strong>.
+            I am currently working as a <strong>Junior Developer at Justo Global</strong>, developing AI-powered applications, backend services, and cloud tools. I've engineered backend components and hybrid RAG pipelines for <strong>Paul AI (Robert V. Finley Legacy Project)</strong> using FastAPI, PostgreSQL, Qdrant, and OpenAI, built features and admin UI for <strong>The Ark</strong> social media platform, implemented cloud access control rules for <strong>Ark Bifrost Portal</strong> in Go and AWS, and contributed to backend services, Stripe refund processing, and Salesforce integration for <strong>Advanced Native Missions</strong>.
           </p>
           <p>
             I've worked as a <strong>Software Developer at ExertSense Solutions</strong>, where I built an event
