@@ -496,4 +496,15 @@
   .line-gutter {
     display: none;
   }
+
+  /* Lock outer shell to dynamic viewport height so only content scrolls */
+  .editor-layout {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .editor-content {
+    padding-bottom: 28px;
+  }
 }
