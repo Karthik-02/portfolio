@@ -147,14 +147,62 @@
   border: 1px solid rgba(74, 222, 128, 0.2);
 }
 
+.about-highlights {
+  list-style: none;
+  margin: 12px 0;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-highlights li {
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.about-highlights li strong {
+  color: var(--text-primary);
+}
+
 @media (max-width: 600px) {
   .about-container {
-    padding: 28px 20px;
+    padding: 20px 16px 32px;
+    gap: 28px;
+  }
+
+  .about-section-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .about-bio {
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+
+  .about-highlights {
+    padding: 12px 14px;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .skills-grid {
+    gap: 8px;
+  }
+
+  .skill-chip {
+    font-size: 12.5px;
+    padding: 6px 12px;
   }
 
   .edu-card {
     flex-direction: column;
     gap: 8px;
+    padding: 16px;
   }
 
   .edu-year {

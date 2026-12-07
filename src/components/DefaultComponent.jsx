@@ -57,7 +57,13 @@ const DefaultComponent = ({ onFileClick }) => {
         </div>
         <div className="hero-tech">
           <span className="hero-tech-label">// stack:</span>
-          {['Nodejs', 'Reactjs', 'MERN', 'Golang', 'Jetpack Compose'].map(t => (
+          {[
+            'Python', 'JavaScript', 'Go', 'SQL',
+            'Node.js', 'Express.js', 'FastAPI', 'REST APIs',
+            'React', 'React Native (basic)',
+            'PostgreSQL', 'Qdrant',
+            'RAG', 'Hybrid Search', 'RRF', 'OpenAI API', 'Codex CLI', 'Antigravity CLI',
+          ].map(t => (
             <span className="tech-badge" key={t}>{t}</span>
           ))}
         </div>

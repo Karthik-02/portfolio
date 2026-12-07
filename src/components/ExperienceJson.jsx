@@ -4,7 +4,7 @@ import '../styles/experience.css';
 
 const experiences = [
   {
-    date: '06/2025 – now',
+    date: 'Jan 2025 – Nov 2026',
     location: 'Coimbatore, Tamil Nadu',
     company: 'Justo Global',
     role: 'Junior Developer',
@@ -14,15 +14,6 @@ const experiences = [
       'Implemented hybrid RAG pipeline combining Qdrant dense vector retrieval with PostgreSQL full-text search, utilizing Reciprocal Rank Fusion (RRF) and evidence evaluation logic.',
       'The Ark: Resolved React Native application issues, revamped administrative panel UI, and implemented backend post view-count tracking & category-based content organization across posts, polls, and reels.',
       'Ark Bifrost Portal: Implemented inbound rules management functionality within an internal cloud access management platform developed using Go and AWS for permission-based access to cloud resources.',
-    ],
-  },
-  {
-    date: '01/2025 – 06/2025',
-    location: 'Coimbatore, Tamil Nadu',
-    company: 'Justo Global',
-    role: 'Software Developer Intern',
-    logo: 'https://media.licdn.com/dms/image/D4D0BAQGpBKjtkJE60w/company-logo_100_100/0/1715777706194/exertsense_solutions_logo?e=1727308800&v=beta&t=XmZGEpneXgr64J_T_faqd8JN2oO_clG-UNFq9keiiFo',
-    details: [
       'Advanced Native Missions: Developed backend application functionality using Node.js, Express.js, and PostgreSQL for a donation management platform.',
       'Contributed to payment refund processing through Stripe and integrated Salesforce workflows.',
       'Introduced user authentication mechanisms and built efficient RESTful backend APIs.',
@@ -32,7 +23,7 @@ const experiences = [
     date: '06/2023 – 11/2023',
     location: 'Chennai, Tamil Nadu',
     company: 'ExertSense Solutions',
-    role: 'Software Developer (Hybrid)',
+    role: 'Software Developer Intern (Hybrid)',
     logo: 'https://media.licdn.com/dms/image/D4D0BAQGpBKjtkJE60w/company-logo_100_100/0/1715777706194/exertsense_solutions_logo?e=1727308800&v=beta&t=XmZGEpneXgr64J_T_faqd8JN2oO_clG-UNFq9keiiFo',
     details: [
       'Built and shipped an event management application using the MERN Stack.',

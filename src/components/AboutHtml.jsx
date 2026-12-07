@@ -3,21 +3,24 @@ import React from 'react';
 import '../styles/about.css';
 
 const skills = [
-  { name: 'JavaScript', dot: '#fbbf24' },
-  { name: 'Node.js', dot: '#4ade80' },
   { name: 'Python', dot: '#38bdf8' },
-  { name: 'FastAPI', dot: '#4ade80' },
-  { name: 'Golang', dot: '#f87171' },
-  { name: 'React', dot: '#38bdf8' },
-  { name: 'PostgreSQL', dot: '#38bdf8' },
-  { name: 'AWS', dot: '#f97316' },
-  { name: 'Qdrant / Vector DB', dot: '#fbbf24' },
-  { name: 'MERN Stack', dot: '#38bdf8' },
+  { name: 'JavaScript', dot: '#fbbf24' },
+  { name: 'Go', dot: '#00add8' },
   { name: 'SQL', dot: '#38bdf8' },
-  { name: 'Java', dot: '#f97316' },
-  { name: 'C / C++', dot: '#a78bfa' },
-  { name: 'MongoDB', dot: '#4ade80' },
-  { name: 'Git', dot: '#f97316' },
+  { name: 'Node.js', dot: '#4ade80' },
+  { name: 'Express.js', dot: '#4ade80' },
+  { name: 'FastAPI', dot: '#4ade80' },
+  { name: 'REST APIs', dot: '#a78bfa' },
+  { name: 'React', dot: '#38bdf8' },
+  { name: 'React Native (basic)', dot: '#38bdf8' },
+  { name: 'PostgreSQL', dot: '#38bdf8' },
+  { name: 'Qdrant', dot: '#fbbf24' },
+  { name: 'RAG', dot: '#f472b6' },
+  { name: 'Hybrid Search', dot: '#f472b6' },
+  { name: 'RRF', dot: '#f472b6' },
+  { name: 'OpenAI API', dot: '#4ade80' },
+  { name: 'Codex CLI', dot: '#a78bfa' },
+  { name: 'Antigravity CLI', dot: '#a78bfa' },
 ];
 
 const education = [
@@ -48,22 +51,48 @@ const AboutHtml = () => {
         </div>
         <div className="about-bio">
           <p>
-            👋 Hello! I'm <strong>Karthik S</strong>, a passionate software developer and M.Sc. Software Systems
-            graduate from <strong>Coimbatore Institute of Technology</strong>. I love building products that sit at
-            the intersection of clean code and great user experience.
+            👋 Software Engineer with nearly 2 years of experience building backend systems, AI-powered applications,
+            and scalable software solutions. Master&apos;s graduate in Software Systems from{' '}
+            <strong>Coimbatore Institute of Technology</strong>.
           </p>
           <p>
-            I am currently working as a <strong>Junior Developer at Justo Global</strong>, developing AI-powered applications, backend services, and cloud tools. I've engineered backend components and hybrid RAG pipelines for <strong>Paul AI (Robert V. Finley Legacy Project)</strong> using FastAPI, PostgreSQL, Qdrant, and OpenAI, built features and admin UI for <strong>The Ark</strong> social media platform, implemented cloud access control rules for <strong>Ark Bifrost Portal</strong> in Go and AWS, and contributed to backend services, Stripe refund processing, and Salesforce integration for <strong>Advanced Native Missions</strong>.
+            💻 My work primarily revolves around building backend services and application features using{' '}
+            <strong>Python, FastAPI, Node.js, Express.js, and PostgreSQL</strong>. I&apos;ve also contributed to
+            AI-powered applications using <strong>Qdrant</strong> and <strong>OpenAI APIs</strong>, working on RAG
+            workflows, hybrid search, document ingestion, and vector retrieval.
           </p>
           <p>
-            I've worked as a <strong>Software Developer at ExertSense Solutions</strong>, where I built an event
-            management application using the MERN Stack. I'm also an active open-source contributor — I've contributed
-            to <strong>IBM's Qiskit</strong> translation project, helping make quantum computing accessible in regional languages.
+            🚀 Throughout my professional experience, I&apos;ve had the opportunity to contribute across different
+            areas of software engineering:
+          </p>
+          <ul className="about-highlights">
+            <li>
+              🔹 <strong>Backend Engineering:</strong> API development, application logic, data handling, and
+              third-party integrations.
+            </li>
+            <li>
+              🔹 <strong>AI &amp; LLM Applications:</strong> Document ingestion pipelines, RAG workflows, hybrid
+              retrieval, vector databases, and LLM integrations.
+            </li>
+            <li>
+              🔹 <strong>Frontend &amp; Application Development:</strong> React Native application improvements, bug
+              fixes, administrative panel updates, and application features.
+            </li>
+            <li>
+              🔹 <strong>Cloud &amp; Access Management:</strong> Contributions to an internal Go-based platform for
+              permission-based AWS resource access and inbound rules management.
+            </li>
+          </ul>
+          <p>
+            ⚙️ I enjoy understanding how systems work, solving engineering problems, and building reliable software. My
+            interests lie in backend engineering, system architecture, and the evolving intersection of software
+            engineering and AI.
           </p>
           <p>
-            Outside of coding I enjoy mentoring — I served as a <strong>Mentor at FOSS Club, CIT</strong> where I
-            facilitated problem-solving workshops and C programming sessions. I'm always looking for the next
-            challenge. 🚀
+            🌏 I&apos;m eager and excited to explore opportunities across tech hubs such as{' '}
+            <strong>Hyderabad, Bengaluru, Pune, Kerala</strong> and anywhere around the world, where I can contribute
+            to innovative projects, collaborate with talented engineering teams, and continue growing as a software
+            engineer.
           </p>
         </div>
       </section>
